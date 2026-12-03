@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 1 — Список задач (DOM Manipulation)</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>Список задач</h1>
+
+  <form id="task-form">
+    <input type="text" id="task-input" placeholder="Введіть нову задачу (напр., <script>alert(1)</script>)" required>
+    <button type="submit">Додати</button>
+  </form>
+
+  <div class="controls">
+    <button type="button" class="filter-btn active" data-filter="all">Усі</button>
+    <button type="button" class="filter-btn" data-filter="active">Активні</button>
+    <button type="button" class="filter-btn" data-filter="completed">Виконані</button>
+    <input type="text" id="search-input" placeholder="Пошук за текстом...">
+  </div>
+
+  <ul id="task-list"></ul>
+</body>
+</html>

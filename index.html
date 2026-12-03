@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота — Об'єктні моделі браузера (DOM та BOM)</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 760px;
+      margin: 50px auto;
+      padding: 0 16px;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    h1 { margin-bottom: 8px; }
+    p.subtitle { color: #475569; margin-bottom: 28px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      display: block;
+      padding: 20px;
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.2s, transform 0.15s;
+    }
+    .card:hover {
+      border-color: #2563eb;
+      transform: translateY(-2px);
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: #2563eb;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <h1>Тема 4: Об'єктні моделі браузера (DOM та BOM)</h1>
+  <p class="subtitle">Оберіть завдання лабораторної роботи для перегляду:</p>
+
+  <div class="grid">
+    <a class="card" href="./Task 1/index.html">
+      <h2>Завдання 1. Список задач</h2>
+      <p>Маніпуляції з DOM-деревом (createElement, textContent), фільтрація та захист від XSS.</p>
+    </a>
+
+    <a class="card" href="./Task 2/index.html">
+      <h2>Завдання 2. DocumentFragment</h2>
+      <p>Бенчмарк рендерингу 2000 записів: пряма вставка проти пакетної вставки через DocumentFragment.</p>
+    </a>
+
+    <a class="card" href="./Task 3/index.html">
+      <h2>Завдання 3. SPA Router</h2>
+      <p>Клієнтська навігація без перезавантаження сторінки через History API (pushState та popstate).</p>
+    </a>
+
+    <a class="card" href="./Task 4/index.html">
+      <h2>Завдання 4. Делегування подій</h2>
+      <p>Єдиний обробник подій на батьківському контейнері з використанням event.target.closest().</p>
+    </a>
+  </div>
+</body>
+</html>

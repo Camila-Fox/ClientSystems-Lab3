@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 2 — Оптимізація рендерингу (DocumentFragment)</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>Тест продуктивності: Пряма вставка vs DocumentFragment</h1>
+
+  <div class="actions">
+    <button id="btn-direct" type="button">Запустити Варіант А (Пряма вставка)</button>
+    <button id="btn-fragment" type="button">Запустити Варіант Б (DocumentFragment)</button>
+    <button id="btn-both" class="secondary" type="button">Порівняти обидва</button>
+  </div>
+
+  <div id="results">Натисніть кнопку для запуску тесту (2000 записів). Результати також дублюються в Console.</div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Запис</th>
+          <th>Значення</th>
+        </tr>
+      </thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+</body>
+</html>
