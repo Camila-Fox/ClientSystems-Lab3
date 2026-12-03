@@ -1,0 +1,12 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 760px;
+  margin: 50px auto;
+  padding: 0 16px;
+  color: #0f172a;
+  background: #f8fafc;
+  background-image: url("background.jpg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-attachment: fixed;
+}
